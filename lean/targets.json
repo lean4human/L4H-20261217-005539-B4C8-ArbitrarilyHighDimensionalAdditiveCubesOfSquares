@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005539-B4C8-ArbitrarilyHighDimensionalAdditiveCubesOfSquares",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "097688242009869ec6194a2719ec991ab68b0267c9326a4e7a6aeda34c2cbf7d",
+      "source": {
+        "revision": "7e0352d2d0055942519f2582d5d49f87d789db51",
+        "path": "README.md",
+        "sha256": "c0028608576682d21b3be1266739526669000ce3d6cc068e7eaaa522a4fe4a54",
+        "authors": [
+          "Tom C. Brown",
+          "Paul Erdős",
+          "Allen R. Freedman"
+        ],
+        "locator": "Erdős Problems no. 782, second question in the problem text. See Cilleruelo and Granville, arXiv:math/0608109v1, Section 3, p. 4, the affine-cube definition and Conjecture 6, and Bremner, Elsholtz and Ulas, arXiv:2604.05459v2, Problem 3.",
+        "prior_credit": "Erdős Problems attributes the question to Brown, Erdős and Freedman. Solymosi conjectured a bound on the dimension. Cilleruelo and Granville derived such a bound conditional on Bombieri–Lang. Bremner, Elsholtz and Ulas constructed infinitely many dimension-three presentations."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $d$, do there exist positive integers $a,b_1,\\ldots,b_d$ such that every vertex\n$$\na+\\sum_{i\\in I}b_i,\\qquad I\\subseteq\\{1,\\ldots,d\\}\n$$\nis a square and distinct subsets give distinct vertices?",
+          "title": "Arbitrarily high-dimensional additive cubes of squares",
+          "value": "This formulation specifies distinct square vertices. A proof or disproof would settle whether dimensions can be unbounded, equivalently whether presentations with nonzero generators can have unbounded dimension."
+        },
+        "zh": {
+          "statement": "对每个正整数 $d$，是否存在正整数 $a,b_1,\\ldots,b_d$，使得下列每个顶点都是平方数，且不同的下标子集给出不同的顶点？\n$$\na+\\sum_{i\\in I}b_i,\\qquad I\\subseteq\\{1,\\ldots,d\\}\n$$",
+          "title": "平方数中任意高维的加法立方体",
+          "value": "这一表述明确要求立方体的平方数顶点互异。证明或否证能回答维数是否无界，也就回答了非零生成元表示的维数是否无界。"
+        }
+      }
+    }
+  }
 }
